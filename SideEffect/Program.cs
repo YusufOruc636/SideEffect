@@ -14,7 +14,7 @@ class Program
     {
         Console.WriteLine("SIDE EFFECT ORNEKLERI\n");
 
-        // 1️⃣ INT (Value Type)
+        // INT (Value Type)
         int a = 10;
         int b = a; // kopya oluşur
 
@@ -26,7 +26,7 @@ class Program
         Console.WriteLine("Side effect yok (value type)\n"); // a değişmedi, b değişti o yuzden side effect yok
 
 
-        // 2️⃣ STRING
+        //  STRING
         string s1 = "Yusuf";
         string s2 = s1;
 
@@ -38,7 +38,7 @@ class Program
         Console.WriteLine("Side effect yok (immutable)\n"); // strıng normalde refarens tiplidir ama immutable olduğu için side effect olmaz
 
 
-        // 3️⃣ ARRAY
+        //  ARRAY
         int[] dizi1 = { 1, 2, 3 };
         int[] dizi2 = dizi1;
 
@@ -50,7 +50,7 @@ class Program
         Console.WriteLine("Side effect var (reference type)\n");// dizi1 ve dizi2 aynı referansı tutar, bu yüzden dizi2'de yapılan değişiklik dizi1'i de etkiler
 
 
-        // 4️⃣ CLASS
+        //  CLASS
         Person p1 = new Person();
         p1.Name = "Ali";
 
